@@ -164,19 +164,35 @@ snap-and-study/
 
 ## Application Screenshots
 
-> Place captured screenshots in [`docs/screenshots/`](./docs/screenshots/) using the filenames below.
+### 1. Landing Page
+![Landing Page](docs/screenshots/landing.png)
 
-| Page | Preview |
-|---|---|
-| **Dashboard** | ![Dashboard](docs/screenshots/dashboard.png) |
-| **Login** | ![Login](docs/screenshots/login.png) |
-| **Register** | ![Register](docs/screenshots/register.png) |
-| **My Documents** | ![My Documents](docs/screenshots/my-documents.png) |
-| **AI Summary** | ![AI Summary](docs/screenshots/ai-summary.png) |
-| **AI Study Chatbot** | ![AI Chatbot](docs/screenshots/ai-chatbot.png) |
-| **AI Quiz Generator** | ![AI Quiz](docs/screenshots/ai-quiz.png) |
-| **History** | ![History](docs/screenshots/history.png) |
-| **Profile** | ![Profile](docs/screenshots/profile.png) |
+### 2. Registration Page
+![Registration Page](docs/screenshots/register.png)
+
+### 3. Login Page
+![Login Page](docs/screenshots/login.png)
+
+### 4. Student Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
+
+### 5. My Documents
+![My Documents](docs/screenshots/my-documents.png)
+
+### 6. AI Summary & Study Notes
+![AI Summary](docs/screenshots/ai-summary.png)
+
+### 7. AI Study Chatbot
+![AI Chatbot](docs/screenshots/ai-chatbot.png)
+
+### 8. AI Quiz Generator & Graded Results
+![AI Quiz](docs/screenshots/ai-quiz.png)
+
+### 9. Study History
+![History](docs/screenshots/history.png)
+
+### 10. Profile & Security Settings
+![Profile](docs/screenshots/profile.png)
 
 ---
 
